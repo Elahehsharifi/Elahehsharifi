@@ -1,17 +1,19 @@
 ##  About Me
 
-I am a Business Development and Sales Engineering professional with experience in international trade, commercial operations, and supply chain management, currently pursuing a Master's degree in Industrial Engineering.
+I am a Commercial Manager and Business Development professional with experience in sales engineering, international trade, commercial operations, and supply chain management. I am also pursuing a Master's degree in Industrial Engineering.
 
-My professional interests lie at the intersection of business strategy, engineering, and technology. I am passionate about identifying business opportunities, optimizing commercial processes, developing strategic partnerships, and leveraging data-driven approaches to improve organizational performance.
+My professional focus lies at the intersection of commercial strategy, engineering, and technology. I am passionate about strategic sourcing, business development, sales engineering, international business, process optimization, and creating sustainable business value.
 
-I am also expanding my technical expertise in data analytics, artificial intelligence, and digital transformation to bridge the gap between business challenges and technology-driven solutions.
+I am continuously expanding my expertise in data analytics, artificial intelligence, and digital transformation to integrate technology and data-driven decision-making into business and industrial processes.
 
-###  Areas of Expertise & Interest
+###  Professional Expertise & Interests
 
-- Sales Engineering & Technical Sales
+- Commercial Management
 - Business Development & Strategic Partnerships
-- International Trade & Commercial Management
-- Supply Chain & Procurement Management
+- Sales Engineering & Technical Sales
+- International Trade & Business
+- Strategic Sourcing & Procurement
+- Supply Chain Management
 - Industrial Engineering & Operations Research
 - Business Process Optimization
 - Data Analytics & Business Intelligence
@@ -27,4 +29,4 @@ I am also expanding my technical expertise in data analytics, artificial intelli
 
 ###  My Goal
 
-To combine business expertise, industrial engineering, and emerging technologies to develop practical, data-driven solutions for complex business and operational challenges.
+To bridge commercial strategy, industrial engineering, and emerging technologies by developing innovative, data-driven solutions that improve business performance and operational efficiency.
